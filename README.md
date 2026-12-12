@@ -1,145 +1,47 @@
-
-<!-- ===================== HEADER ===================== -->
-
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:14251B,100:0D1117&height=190&section=header&text=SURYANSH&fontSize=65&fontColor=B6F09C&fontAlignY=45&desc=ENGINEERING%20IDEAS%20INTO%20REALITY&descSize=13&descAlignY=72&animation=fadeIn" />
+<img src="assets/header.svg" alt="Suryansh Shukla — computer science student in India. Backend, systems and applied AI." width="100%">
 
-<a href="https://github.com/SuryanshShukla1">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3000&pause=1000&color=B6F09C&center=true&vCenter=true&width=650&height=40&lines=Computer+Science+Student;Full-Stack+Developer;Exploring+AI+%26+Systems+Engineering;Building+things+that+actually+work." />
-</a>
+<br>
 
-<p>
-  <a href="https://linkedin.com/in/suryansh-s-369338307">
-    <img src="https://img.shields.io/badge/LINKEDIN-0D1117?style=for-the-badge&logo=linkedin&logoColor=B6F09C"/>
-  </a>
-  <a href="https://kshar.vercel.app/">
-    <img src="https://img.shields.io/badge/PORTFOLIO-0D1117?style=for-the-badge&logo=vercel&logoColor=B6F09C"/>
-  </a>
-  <a href="https://github.com/SuryanshShukla1">
-    <img src="https://img.shields.io/badge/GITHUB-0D1117?style=for-the-badge&logo=github&logoColor=B6F09C"/>
-  </a>
-</p>
+<a href="https://www.linkedin.com/in/suryansh-s-369338307/"><img src="assets/link-linkedin.svg" alt="LinkedIn" height="44"></a>&nbsp;
+<a href="https://kshar.vercel.app/"><img src="assets/link-portfolio.svg" alt="Portfolio" height="44"></a>&nbsp;
+<a href="https://github.com/SuryanshShukla1"><img src="assets/link-github.svg" alt="GitHub" height="44"></a>
 
 </div>
 
----
+<br>
 
-<!-- ===================== ABOUT ===================== -->
+<img src="assets/section-about.svg" alt="01 About" width="100%">
 
-## `01` / A LITTLE ABOUT ME
+I'm a computer science student in India who likes knowing what is happening underneath a piece of software, and then building it from scratch to prove it to myself. Most of my work sits between backend engineering and applied AI: the services, the data models, and the agent logic that sits on top of them.
 
-I'm Suryansh, a Computer Science student interested in the engineering behind great software.
+Lately that has meant a multi-agent decision system, an automation studio, and a native desktop app written in Rust. I'm not trying to be an expert in everything. I would rather take one problem at a time, break it, and come out understanding it.
 
-I like understanding how things work beneath the surface, not just getting them to work.
+<img src="assets/terminal.svg" alt="Terminal: whoami — suryansh, computer science student, india. focus — backend engineering, system design, applied AI, Rust, Windows internals. now — building LUMEN, BuildCycle, KSHAR." width="100%">
 
-- Building full-stack applications and AI-powered systems.
-- Exploring systems programming with Rust.
-- Interested in backend architecture, distributed systems and AI agents.
-- Learning by building, experimenting and breaking things.
+<br>
 
-<br/>
+<img src="assets/section-work.svg" alt="02 Selected work" width="100%">
 
-> *Curiosity gets me started. Engineering keeps me going.*
+<a href="https://kshar.vercel.app/"><img src="assets/project-kshar.svg" alt="KSHAR — an AI automation studio with human-gated agent workflows. Animated pipeline: intake, classify, draft, human gate. Next.js, Zustand, Vercel. Live." width="100%"></a>
 
----
+<a href="https://github.com/varunp80/BuildCycle1"><img src="assets/project-buildcycle.svg" alt="BuildCycle — a multi-agent equipment reuse decision system with four reuse gates. Python, FastAPI, SQLite, MCP. Team project for the Kaya AI Grand Challenge 2026." width="100%"></a>
 
-<!-- ===================== PROJECTS ===================== -->
+<img src="assets/project-lumen.svg" alt="LUMEN — a desktop RGB controller for the Lenovo LOQ keyboard, shown with an animated lighting wave. Rust, Tauri, Svelte. In development." width="100%">
 
-## `02` / SELECTED WORK
+<br>
 
-<table>
-<tr>
-<td width="50%" valign="top">
+<img src="assets/section-stack.svg" alt="03 Stack" width="100%">
 
-### ◈ KSHAR
+<img src="assets/stack.svg" alt="Web: TypeScript, React, Next.js, Vercel. Systems and desktop: Rust, Tauri, Svelte. Backend and AI: Python, FastAPI, SQLite, Pydantic, MCP, LLM agents. Exploring: system design, Windows internals, systems programming in Rust, LLM-powered applications." width="100%">
 
-**AI Automation Studio**
+<br>
 
-A portfolio-first studio exploring intelligent workflows and business automation.
+<img src="assets/section-activity.svg" alt="04 Activity" width="100%">
 
-[Explore Repository ↗](https://github.com/SuryanshShukla1/Kshar)
+<img src="assets/activity.svg" alt="GitHub contribution graph for the last 12 months, refreshed daily." width="100%">
 
-[Live Website ↗](https://kshar.vercel.app/)
+<br>
 
-</td>
-<td width="50%" valign="top">
-
-### ◈ BuildCycle
-
-**Construction Material Intelligence**
-
-An AI-powered system for discovering, evaluating and reusing surplus construction equipment across sites.
-
-[Explore Repository ↗](https://github.com/SuryanshShukla1/BuildCycle1)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### ◈ LUMEN
-
-**Systems & Hardware**
-
-Exploring Windows hardware control, Rust backends and desktop application engineering.
-
-</td>
-<td width="50%" valign="top">
-
-### ◈ What's next?
-
-**Always experimenting**
-
-Interested in building tools that solve interesting problems, from low-level systems to AI-powered applications.
-
-</td>
-</tr>
-</table>
-
----
-
-<!-- ===================== TECHNOLOGIES ===================== -->
-
-## `03` / TECHNOLOGIES & TOOLS
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=rust,python,javascript,typescript,react,nextjs,nodejs,tailwind,fastapi&theme=dark" />
-</p>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=mongodb,mysql,sqlite,git,github,figma,vscode,linux&theme=dark" />
-</p>
-
-<p align="center">
-  <sub>Tools I work with and technologies I'm actively exploring.</sub>
-</p>
-
----
-
-<!-- ===================== GITHUB ACTIVITY ===================== -->
-
-## `04` / GITHUB ACTIVITY
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=SuryanshShukla1&show_icons=true&hide_border=true&bg_color=0D1117&title_color=B6F09C&icon_color=B6F09C&text_color=C9D1D9&rank_icon=github" />
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SuryanshShukla1&layout=compact&hide_border=true&bg_color=0D1117&title_color=B6F09C&text_color=C9D1D9" />
-
-<br/><br/>
-
-<img width="65%" src="https://github-readme-streak-stats.herokuapp.com/?user=SuryanshShukla1&hide_border=true&background=0D1117&ring=B6F09C&fire=B6F09C&currStreakLabel=B6F09C&sideLabels=C9D1D9&dates=8B949E" />
-
-</div>
-
----
-
-<!-- ===================== FOOTER ===================== -->
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:14251B,100:0D1117&height=100&section=footer&text=BUILD.%20LEARN.%20REPEAT.&fontSize=22&fontColor=B6F09C&animation=fadeIn" />
-
-<sub>Designed with curiosity. Built with intent.</sub>
-
-</div>
+<img src="assets/footer.svg" alt="Every graphic on this page is an SVG in this repository." width="100%">
